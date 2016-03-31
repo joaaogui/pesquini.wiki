@@ -23,8 +23,8 @@ João Guilherme|13/0011126
 # StyleSheet - Pesquini
 
 ## Sumary
-1. [Introduction](StyleSheet#1.introduction)
-2. [Inspirations for the patterns](StyleSheet#2.-Inspirations-for-the-patterns)
+1. [Introduction](StyleSheet#1-introduction)
+2. [Inspirations for the patterns](StyleSheet#2-Inspirations-for-the-patterns)
 3. [Indentação e padrões de texto](https://github.com/Sleandrokanis/pesquini/wiki/StyleSheet.md#3-indentação-e-padrões-de-texto)
 4. [Métodos](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#4-métodos)
 5. [Strings](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#5-strings)
