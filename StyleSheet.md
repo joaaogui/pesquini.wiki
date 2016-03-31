@@ -13,10 +13,10 @@ João Guilherme|13/0011126
 
 
 
-# Documento de Estilo - Pesquini
+# StyleSheet - Pesquini
 
-## Sumário
-1. [Introdução](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#1-introdução)
+## Sumary
+1. [Introduction](StyleSheet#1. Introduction)
 2. [Inspirações para os padrões](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#2-inspirações-para-os-padrões)
 3. [Indentação e padrões de texto](https://github.com/Sleandrokanis/pesquini/wiki/StyleSheet.md#3-indentação-e-padrões-de-texto)
 4. [Métodos](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#4-métodos)
