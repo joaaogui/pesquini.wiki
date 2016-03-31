@@ -24,19 +24,19 @@ João Guilherme|13/0011126
 
 ## Sumary
 1. [Introduction](#1-introduction)
-2. [Inspirations for the patterns](StyleSheet#2-inspirations-for-the-patterns)
-3. [Indentação e padrões de texto](https://github.com/Sleandrokanis/pesquini/wiki/StyleSheet.md#3-indentação-e-padrões-de-texto)
-4. [Métodos](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#4-métodos)
-5. [Strings](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#5-strings)
-6. [Routes](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#6-routes)
-7. [Hashs](https://github.com/Sleandrokanis/pesquini/wiki/StyleSheet.md#7-hashs)
-8. [Curly Braces (Chaves)](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#8-curly-braces-chaves)
-9. [Arrays (Colchetes)](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#9-arrays-colchetes)
-10. [Migrates (Migrações)](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#10-migrates-migrações)
-11. [Estrutura das classes](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#11-estrutura-das-classes)
-12. [Métodos e atributos privados (Private)](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#12-métodos-e-atributos-privados-private)
-13. [Estilo do HTML](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#13-estilo-do-html)
-14. [Estilo do SASS/CSS](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#14-estilo-do-sasscss)
+2. [Inspirations for the patterns](#2-inspirations-for-the-patterns)
+3. [Indentação e padrões de texto](#3-indentação-e-padrões-de-texto)
+4. [Métodos](#4-métodos)
+5. [Strings](#5-strings)
+6. [Routes](#6-routes)
+7. [Hashs](#7-hashs)
+8. [Curly Braces (Chaves)](#8-curly-braces-chaves)
+9. [Arrays (Colchetes)](#9-arrays-colchetes)
+10. [Migrates (Migrações)](#10-migrates-migrações)
+11. [Estrutura das classes](#11-estrutura-das-classes)
+12. [Métodos e atributos privados (Private)](#12-métodos-e-atributos-privados-private)
+13. [Estilo do HTML](#13-estilo-do-html)
+14. [Estilo do SASS/CSS](#14-estilo-do-sasscss)
 
 ## 1. Introduction
 
