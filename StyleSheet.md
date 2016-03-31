@@ -35,13 +35,15 @@ João Guilherme|13/0011126
 
 In a software project, regardless of its magnitude, it is ideal that it is built in the best possible way. Among the many things that affect this construction, the quality of the code is one of them. It regards various aspects, ranging from the code style (focus of this document), good programming techniques, optimization, among other things.
 
-Thus, this document aims to bring the code style pattern that must be followed in **Pesquini**. When all developers follow the same pattern, reading and visibility code will be more uniform, thereby improving the experience of the developer.
+Thus, this document aims to bring the code style pattern that must be followed in **Pesquini**. When all developers follow the same pattern, reading and visibility of the code will be more uniform, thereby improving the experience of the developer and the reader.
 
 
 ## 2. Inspirations for the patterns
-As escolhas contidas neste documento vieram de diversas fontes, sendo as principais:
-* Estilo utilizado pela comunidade Ruby em si (pode ser comparado com as respostas relativas no Stack Overflow), com o livro [Rails Tutorial](https://www.railstutorial.org/book), escrito por Michael Hartl
-* Livro (Ruby Metaprogramming)[https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2], o software (Noosfero)[https://github.com/noosfero/noosfero].
+The choices in this document came from several sources, the main ones being :
+
+* The style used by the ruby community, (https://www.railstutorial.org/book), written by Michael Hartl
+* Ruby Metaprogramming [https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2]
+* The software (Noosfero)[https://github.com/noosfero/noosfero].
 
 ## 3. Indentação e padrões de texto
 Estes itens são completamente configurados em qualquer editor de texto/IDE decentes. Os padrões utilizados são os mesmos utilizados pela comunidade Ruby,
