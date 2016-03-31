@@ -1,9 +1,16 @@
-### Universidade de Brasília - FGA
-### Disciplina: Técnicas de Programação Turma: A - 1/2016
-### Professor: Maurício Serrano
-### Alunos: 
+ Universidade de Brasília - FGA
+ Disciplina: Técnicas de Programação Turma: A - 1/2016
+ Professor: Maurício Serrano
 
-Alunos|Matricula|
+### Revision History
+Date|Version|Description|Author
+-----|------|---------|-------
+30/03/2016|1.0|Creation of the doc|Gustavo Nascimento, Leandro Kanis, Guilherme Santos
+30/03/2016|1.1|Adding introduction and comments style|João Guilherme, Gustavo Nascimento
+
+### Students: 
+
+Student|Id|
 -----|------|
 Leandro Alves|10/0110304
 Gustavo Araujo|11/0061250
@@ -16,8 +23,8 @@ João Guilherme|13/0011126
 # StyleSheet - Pesquini
 
 ## Sumary
-1. [Introduction](StyleSheet#1. Introduction)
-2. [Inspirações para os padrões](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#2-inspirações-para-os-padrões)
+1. [Introduction](StyleSheet#1.-Introduction)
+2. [Inspirations for the patterns](StyleSheet#2.-Inspirations-for-the-patterns)
 3. [Indentação e padrões de texto](https://github.com/Sleandrokanis/pesquini/wiki/StyleSheet.md#3-indentação-e-padrões-de-texto)
 4. [Métodos](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#4-métodos)
 5. [Strings](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#5-strings)
