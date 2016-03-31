@@ -31,14 +31,14 @@ João Guilherme|13/0011126
 13. [Estilo do HTML](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#13-estilo-do-html)
 14. [Estilo do SASS/CSS](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#14-estilo-do-sasscss)
 
-## 1. Introdução
-Em um projeto de software, independente de sua magnitude, é ideal que ele seja construído da melhor maneira possível. Dentre as diversas coisas que afetam esta construção, está abrigado a qualidade do código. A qualidade do código tange vários aspectos, que vão desde o estilo do código (foco desse documento),
-quanto em boas técnicas de programação, otimizações, dentre outras coisas.
+## 1. Introduction
 
-Desse modo, este documento tem como objetivo trazer o padrão de estilo de código que deve ser seguido no **Pesquini**. Ao todos os desenvolvedores seguirem o mesmo padrão,
-a leitura e visuabilidade do código fica mais uniforme, melhorando assim a experiência do programador.
+In a software project, regardless of its magnitude, it is ideal that it is built in the best possible way. Among the many things that affect this construction, the quality of the code is one of them. It regards various aspects, ranging from the code style (focus of this document), good programming techniques, optimization, among other things.
 
-## 2. Inspirações para os padrões
+Thus, this document aims to bring the code style pattern that must be followed in **Pesquini**. When all developers follow the same pattern, reading and visibility code will be more uniform, thereby improving the experience of the developer.
+
+
+## 2. Inspirations for the patterns
 As escolhas contidas neste documento vieram de diversas fontes, sendo as principais:
 * Estilo utilizado pela comunidade Ruby em si (pode ser comparado com as respostas relativas no Stack Overflow), com o livro [Rails Tutorial](https://www.railstutorial.org/book), escrito por Michael Hartl
 * Livro (Ruby Metaprogramming)[https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2], o software (Noosfero)[https://github.com/noosfero/noosfero].
@@ -113,7 +113,7 @@ ressaltados no livro (Eloquent Ruby)[http://www.amazon.com/Eloquent-Ruby-Addison
 Exemplo:
 ![Exemplo de Cabeçalho](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
 
-## 16. Comments style
-+ The comments should always start with a lowercase letter.
-+ Always have be a space after the beginning of the comment.
-+ Comments should only begin with a capital letter in the file header
+## 16. Estilo dos comentários
++ Os comentários devem sempre começar com letra minúscula.
++ Deve haver sempre um espaço depois de iniciado o comentário.
++ Os comentários só devem começar com letra maiúscula no cabeçalho de arquivo
