@@ -23,7 +23,7 @@ João Guilherme|13/0011126
 # StyleSheet - Pesquini
 
 ## Sumary
-1. [Introduction](StyleSheet#Introduction)
+1. [Introduction](StyleSheet#1.introduction)
 2. [Inspirations for the patterns](StyleSheet#2.-Inspirations-for-the-patterns)
 3. [Indentação e padrões de texto](https://github.com/Sleandrokanis/pesquini/wiki/StyleSheet.md#3-indentação-e-padrões-de-texto)
 4. [Métodos](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#4-métodos)
@@ -38,7 +38,7 @@ João Guilherme|13/0011126
 13. [Estilo do HTML](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#13-estilo-do-html)
 14. [Estilo do SASS/CSS](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#14-estilo-do-sasscss)
 
-## Introduction
+## 1. Introduction
 
 In a software project, regardless of its magnitude, it is ideal that it is built in the best possible way. Among the many things that affect this construction, the quality of the code is one of them. It regards various aspects, ranging from the code style (focus of this document), good programming techniques, optimization, among other things.
 
