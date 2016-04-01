@@ -95,15 +95,16 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ## 11. Structure of Classes
 + In the declaration of a class, there must always be a blank line after the declaration and before closing the class.
-+ There should always be a blank line before and after the inheritance specification (exemplo: **CreateUsers < ActiveRecord::Migration**  
-     class CreateUsers < ActiveRecord::Migration  
-     def  
-      ...  
-     end  
++ There should always be a blank line before and after the inheritance specification (exemplo: **CreateUsers < ActiveRecord::Migration**
+  
+        class CreateUsers < ActiveRecord::Migration  
+            def  
+             ...  
+            end  
 
-## 12. Métodos e atributos privados (Private)
-+ deve haver uma quebra de linha antes e depois da declaração do **Private**
-* Não deve haver nível de indentação nos itens dentro do private.
+## 12.  Methods and Attributes privet
++ There should b a break line after a private declaration.
+* There should be no indentation after a private statement.  
 
 ## 13. Estilo do HTML
 + Sempre deve haver um espaço após o início, e um antes do final, na utilização do embedded-ruby (Exemplo: **<%= a.name %>**)
