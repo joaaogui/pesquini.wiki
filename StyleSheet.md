@@ -111,8 +111,28 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
             end      
 
 ## 12.  Methods and Attributes private
-+ There should b a break line after a private declaration.
-* There should be no indentation after a private statement.  
++ There should be a break line after a private declaration.
+* There should be no indentation after a private statement.
+  
+         #right  
+        private  
+        def
+  
+         ...
+  
+        end  
+         #wrong  
+        private def
+  
+         ...    
+        end  
+         #Also wrong
+        private
+          def  
+         
+             ...
+       
+          end
 
 ## 13. HTML Style
 + Always there must be a blanck space before and after a statement within the embedded-ruby (Exemplo: **<%= a.name %>**)
