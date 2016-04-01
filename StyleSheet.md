@@ -135,10 +135,30 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
           end
 
 ## 13. HTML Style
-+ Always there must be a blanck space before and after a statement within the embedded-ruby (Exemplo: **<%= a.name %>**)
++ Always there must be a blanck space before and after a statement within the embedded-ruby  
+
+      #right
+     <div class = "search_from_enterprises">
+       <h1>Ferramenta de busca</h1>
+       <hr>
+       <%= search_from_for @search do |f| %>
+
+      #wrong  
+      <div class = "search_from_enterprises">
+        <h1>Ferramenta de busca</h1>
+        <hr>
+        <%=search_from_for @search do |f|%>  
+   
 + The same valid standards for **.rb** files quoted before will  apply on **.html** files
-+ In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content. Exemplo:
-**<li><%= link_to 'users', users_path %></li>**
++ In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content. 
+
+     #right  
+     <li><%= link_to 'users', users_path %></li>  
+
+     #wrong  
+     <li>
+       <%= link_to 'users', users_path %>   
+     </li>
 
 ## 14. Estilo do SASS/CSS
 + Deve haver um espaço antes das chaves. Exemplo:
