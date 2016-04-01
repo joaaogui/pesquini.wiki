@@ -52,18 +52,19 @@ The choices in this document came from several sources, the main ones being :
 * Ruby Metaprogramming [https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2]
 * The software (Noosfero)[https://github.com/noosfero/noosfero].
 
-## 3. Indentação e padrões de texto
-Estes itens são completamente configurados em qualquer editor de texto/IDE decentes. Os padrões utilizados são os mesmos utilizados pela comunidade Ruby,
-ressaltados no livro (Eloquent Ruby)[http://www.amazon.com/Eloquent-Ruby-Addison-Wesley-Professional-Series/dp/0321584104].
+## 3. Identation and text patterns
 
-### Padrões:
+This itens are completely configurable in the most up-to-date IDE's. The patterns utilized here are the same of the Ruby community, highlighted in the book _Eloquent Ruby_.
+
+### Patterns:
  1. Indent Using Spaces: **true**
  2. Tab Width: **2**
  
-## 4. Métodos
-### Uso do parêntese
-+ Caso a função não receba parâmetros, não deverão ser utilizados parênteses
-+ Sempre que no parâmetro for utilizado uma Hash de atributos (exemplo: **email: @user.email**), deve ser utilizado parênteses.
+## 4. Methods
+### Parentheses use:
+
++ If the function doesn't receive parameters, there shouldn't be any use of parentheses.
++ In any case that the parameter utilizes a atribute hash, the parentheses should be used.(exemple: **email: @user.email**).
 + Sempre que for chamado um método para o retorno da função (exemplo: **user.find(2).name**), deverá ser utilizado parênteses
 + Sempre que a ultima letra do nome do método for o carácter **=**, deverá ser utilizado parênteses. (Exemplo: **def current_user=(user))
 + Qualquer outro caso não citado, não deverá utilizar parênteses.
@@ -80,8 +81,7 @@ ressaltados no livro (Eloquent Ruby)[http://www.amazon.com/Eloquent-Ruby-Addison
 + Deverá ser utilizado aspas simples para os nomes
 
 ## 7. Hashs
-+ A hash deverá sempre ser acessada através de dois-pontos **:**, ao invés de **=>**. Exemplo:
-**get :index, user: @user**
++ The hash should always be accessed through two point **:**, rather than **=>. Exemple: **get :index, user: @user**
 
 ## 8. Curly Braces 
 + There always have to be one space after the beginning of the curly braces and one before finished. Exemple: 
