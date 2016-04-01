@@ -95,21 +95,29 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ## 11. Structure of Classes
 + In the declaration of a class, there must always be a blank line after the declaration and before closing the class.
-+ There should always be a blank line before and after the inheritance specification (exemplo: **CreateUsers < ActiveRecord::Migration**
-  
++ There should always be a blank line before and after the inheritance specification    
+         right
         class CreateUsers < ActiveRecord::Migration  
-            def  
+            def    
+
              ...  
+
             end  
 
-## 12.  Methods and Attributes privet
+         wrong
+        class CreateUsers<ActiveRecord::Migration  
+            def  
+             ...  
+            end      
+
+## 12.  Methods and Attributes private
 + There should b a break line after a private declaration.
 * There should be no indentation after a private statement.  
 
-## 13. Estilo do HTML
-+ Sempre deve haver um espaço após o início, e um antes do final, na utilização do embedded-ruby (Exemplo: **<%= a.name %>**)
-+ Os mesmos padrões válidos para os arquivos .rb já citados também valerão para os arquivos .html
-+ Caso não exceda o limite de 80 carácteres (colunas), as tags deverão ficar na mesma linha que o conteúdo. Exemplo:
+## 13. HTML Style
++ Always there must be a blanck space before and after a statement within the embedded-ruby (Exemplo: **<%= a.name %>**)
++ The same valid standards for **.rb** files quoted before will  apply on **.html** files
++ In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content. Exemplo:
 **<li><%= link_to 'users', users_path %></li>**
 
 ## 14. Estilo do SASS/CSS
