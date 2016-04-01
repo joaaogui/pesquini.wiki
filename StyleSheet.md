@@ -95,8 +95,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ## 11. Structure of Classes
 + In the declaration of a class, there must always be a blank line after the declaration and before closing the class.
-+ There should always be a blank line before and after the inheritance specification (exemplo: **CreateUsers < ActiveRecord::Migration**  
-    CreateUsers < ActiveRecord::Migration
++ There should always be a blank line before and after the inheritance specification (exemplo: **CreateUsers < ActiveRecord::Migration**
 
 ## 12. Métodos e atributos privados (Private)
 + deve haver uma quebra de linha antes e depois da declaração do **Private**
