@@ -96,14 +96,14 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 ## 11. Structure of Classes
 + In the declaration of a class, there must always be a blank line after the declaration and before closing the class.
 + There should always be a blank line before and after the inheritance specification        
-         right  
+         right    
         class CreateUsers < ActiveRecord::Migration  
-            def    
-
-             ...  
-
-            end  
-         wrong
+            def      
+                    
+             ...    
+                   
+            end         
+         wrong  
         class CreateUsers<ActiveRecord::Migration  
             def  
              ...  
