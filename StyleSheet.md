@@ -160,20 +160,20 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
           <%= link_to 'users', users_path %>   
         </li>
 
-## 14. Estilo do SASS/CSS
-+ Deve haver um espaço antes das chaves. Exemplo:
+## 14. Style of SASS/CSS
++ There should have one space before the curly braces. Exemple: 
 ** .users-new { padding: 40px; } **
-+ O mesmo estilo utilizado em arquivos .rb deve ser utilizado em arquivos .css e SASS
++ The same style utilized in files .rb should be utilized in files .css and SASS.
 
-## 15. Estilo do cabeçalho
-+ Deve haver sempre o nome do arquivo
-+ Deve haver sempre o propósito deste arquivo
-+ Deve haver sempre o nome da licença
-+ Deve haver sempre o nome do projeto
-+ Deve haver sempre o nome da faculdade.
+## 15. Style of the header
++ There should always be the name of the file.
++ There should always be the purpose of the file.
++ There should always be the nome of the license. 
++ There should always be the name of the file.
++ There should always be the name of the university.
 
 Exemplo:
-![Exemplo de Cabeçalho](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
+![Exemple of the Header](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
 
 ## 16. Comments style
 + The comments should always start with a lowercase letter.
