@@ -37,6 +37,7 @@ João Guilherme|13/0011126
 12. [Métodos e atributos privados (Private)](#12-métodos-e-atributos-privados-private)
 13. [Estilo do HTML](#13-estilo-do-html)
 14. [Estilo do SASS/CSS](#14-estilo-do-sasscss)
+17. [Variables](#17-Variables)
 
 ## 1. Introduction
 
@@ -100,9 +101,9 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
          #right    
         class CreateUsers < ActiveRecord::Migration  
             def      
-               #blank     
+                   
              ...    
-               #blank    
+                  
             end         
          #wrong  
         class CreateUsers<ActiveRecord::Migration  
@@ -115,19 +116,19 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 * There should be no indentation after a private statement.
   
          #right  
-        private  
-        def
+         private  
+         def
   
-         ...
+          ...
   
-        end  
+         end  
          #wrong  
-        private def
+         private def
   
          ...    
-        end  
+         end  
          #Also wrong
-        private
+         private
           def  
          
              ...
@@ -178,4 +179,13 @@ Exemplo:
 ## 16. Comments style
 + The comments should always start with a lowercase letter.
 + Always have be a space after the beginning of the comment.
-+ Comments should only begin with a capital letter in the file header
++ Comments should only begin with a capital letter in the file header  
+
+## 17. Variables
++ The name of the variable should always represent what is stores  
++ Composite variables names should use snake case  
++ Variables must always be initialized after declared
+        #right
+        @@states_list = State.all_states
+        #wrong
+        @@sl = State.allstates
