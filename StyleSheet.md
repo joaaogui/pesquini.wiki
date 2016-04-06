@@ -38,7 +38,7 @@ João Guilherme|13/0011126
 13. [Estilo do HTML](#13-estilo-do-html)
 14. [Estilo do SASS/CSS](#14-estilo-do-sasscss)
 15. [Style of the header](#15-style-of-header)
-16. [Comments style](16#-comments-style)
+16. [Comments style](#16-comments-style)
 17. [Variables](#17-variables)
 
 ## 1. Introduction
@@ -187,7 +187,7 @@ Exemplo:
 + The name of the variable should always represent what is stores  
 + Composite variables names should use snake case  
 + Variables must always be initialized after declared  
-        #right
-        @@states_list = State.all_states
-        #wrong
-        @@sl = State.allstates
+          #right  
+          @@states_list = State.all_states  
+          #wrong  
+          @@sl = State.allstates  
