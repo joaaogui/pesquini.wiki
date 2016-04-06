@@ -32,12 +32,12 @@ João Guilherme|13/0011126
 7. [Hashs](#7-hashs)
 8. [Curly Braces (Chaves)](#8-curly-braces-chaves)
 9. [Arrays (Colchetes)](#9-arrays-colchetes)
-10. [Migrates (Migrações)](#10-migrates-migrações)
-11. [Estrutura das classes](#11-estrutura-das-classes)
-12. [Métodos e atributos privados (Private)](#12-métodos-e-atributos-privados-private)
-13. [Estilo do HTML](#13-estilo-do-html)
-14. [Estilo do SASS/CSS](#14-estilo-do-sasscss)
-15. [Style of the header](#15-style-of-header)
+10. [Migrates](#10-migrates)
+11. [Structure of Classes](#11-structure-of-classes)
+12. [Methods and Attributes private](#12-methods-and-attributes-private)
+13. [HTML Style](#13-html-style)
+14. [Style of SASS/CSS](#14-style-of-sass/css)
+15. [Style of the header](#15-style-of-the-header)
 16. [Comments style](#16-comments-style)
 17. [Variables](#17-variables)
 
@@ -113,7 +113,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
              ...  
             end      
 
-## 12.  Methods and Attributes private
+## 12. Methods and Attributes private
 + There should be a break line after a private declaration.
 * There should be no indentation after a private statement.
   
@@ -186,7 +186,8 @@ Exemplo:
 ## 17. Variables
 + The name of the variable should always represent what is stores  
 + Composite variables names should use snake case  
-+ Variables must always be initialized after declared  
++ Variables must always be initialized after declared   
+ 
           #right  
           @@states_list = State.all_states  
           #wrong  
