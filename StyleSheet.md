@@ -190,4 +190,4 @@ Exemple:
 + Variables should be used for only **one** purpose  
 
 Exemple:
-![Exemple of variables](https://imageshack.com/i/pnUqpPqep)
+![Exemple of variables](http://imageshack.com/a/img923/7558/UqpPqe.png)
