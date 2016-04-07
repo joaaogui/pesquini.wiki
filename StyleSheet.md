@@ -102,6 +102,9 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
        
           end  
 
+4.3. Return value    
++ Whenever a method return any type of value there must use the return statement     
+
 ## 5. Strings
 + Sempre que na string for utilizado <b>#{ }</b>, deverá ser utilizado aspas dupla. Em qualquer outro caso, deverá ser utilizado aspas simples. Exemplos:
 1. **"#{@user.name}"**
@@ -170,4 +173,9 @@ Exemple:
 + Variables should be used for only **one** purpose  
 
 Exemple:
-![Exemple of variables](http://imageshack.com/a/img923/7558/UqpPqe.png)
+![Exemple of variables](http://imageshack.com/a/img923/7558/UqpPqe.png)  
+
+## 17. Conditional Structure  
++ The program flow must be clear, putting the normal flow on the **if** statement and the alternative in **else**  
++ For every _**if**_ there must be one _**else**_. If the _**else**_ doesn't do anything you must put a comment
+_/*nothing to do*/_  
