@@ -30,8 +30,8 @@
     String corporate_name
     Integer sanctions_count
     Float payments_sum
-    sanction**    # Variable that keeps the sanction type data.
-    payment **    # Variable that keeps the payment type data.
+    sanction    # Variable that keeps the sanction type data.
+    payment    # Variable that keeps the payment type data.
     enterprise_group  # Variable that keeps the enterprise data.
     s             # Variable that keeps the sanction new created.
     e             # Variable that keeps the enterprise new created.
