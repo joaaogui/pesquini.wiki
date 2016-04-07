@@ -16,12 +16,12 @@
 
 ##Controllers
 
-[[Application Controller]]          
-[Enterprise Controller](https://github.com/TP12016/pesquini/wiki/enterprises_controller)     
-[Session Controller](https://github.com/TP12016/pesquini/wiki/sessions_controller)       
-[Statistics Controller](https://github.com/TP12016/pesquini/wiki/statistics_controller)         
-[User Controller](https://github.com/TP12016/pesquini/wiki/users_controller)              
-[Welcome Controller](https://github.com/TP12016/pesquini/wiki/welcome_controller)                           
+* [[Application Controller]]          
+* [[Enterprise Controller]]
+* [[Session Controller]]      
+* [[Statistics Controller]]      
+* [[User Controller]]           
+* [[Welcome Controller]]                        
          
 
 
