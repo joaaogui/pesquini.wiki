@@ -40,7 +40,7 @@
 * **sanction**    
  * Stores the sanctions.
 
-* **payment **  
+* **payment**  
  * Stores the payments.
 
 * **enterprise_group**  
