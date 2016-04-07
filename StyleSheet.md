@@ -29,7 +29,7 @@ João Guilherme|13/0011126
 4. [Métodos](#4-métodos)
 
  > 4.1. [Parentheses Use](#41-parentheses-use)  
- > 4.2. [Structure of comments in methods]
+ > 4.2. [Structure of comments in methods](#42-structure-of-comments-in-methods)
 
 5. [Strings](#5-strings)
 6. [Routes](#6-routes)
@@ -75,12 +75,12 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + Sempre que for chamado um método para o retorno da função (exemplo: **user.find(2).name**), deverá ser utilizado parênteses
 + Sempre que a ultima letra do nome do método for o carácter **=**, deverá ser utilizado parênteses. (Exemplo: **def current_user=(user))
 + Qualquer outro caso não citado, não deverá utilizar parênteses.
-+ Sempre deve haver uma quebra de linha antes e após o método  
-### 4.2 Structure of comments in methods  
++ Sempre deve haver uma quebra de linha antes e após o método    
+### 4.2. Structure of comments in methods    
 
-+Before a declaration of a method there must be a comment explaining the purpose of a method, what valeu he return and what variables he have  
++ Before a declaration of a method there must be a comment explaining the purpose of a method, what valeu he return and what variables he have    
 
-        =begin
+        =begin  
         Name: Name of the method  
         Variables: List with the name of the variables
         Purpose: Explanation of the method  
