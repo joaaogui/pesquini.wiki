@@ -4,13 +4,13 @@
 
 # Methods
 
-* def enterprise_payment_position(enterprise)
+* **def enterprise_payment_position(enterprise)**
  * Method that controls the position of every enterprise
 
-* def index
+* **def index**
  * Method that controls enterprises search.
 
-* def show
+* **def show**
  * Method  that communicates with the view to show enterprises attributes.
 
 # Variables
