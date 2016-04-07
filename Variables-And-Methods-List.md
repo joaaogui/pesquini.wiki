@@ -38,6 +38,15 @@
 * Integer Enterprise_id
 
 #### Sanction
+
+* Date initial_date
+* Date final_date
+* String process_number
+* String sanction_organ
+* Integer enterprise_id
+* Integer sanction_type_id
+* Integer state_id
+
 #### Sanction Type  
 
 ### Controller
