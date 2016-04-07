@@ -3,11 +3,13 @@
 ## Models
 
 [[Enterprise]]
+
 [[Payment]]
-[Sanction]
-[Sanction Type]
-[State]
-[User]
+
+[[Sanction]]
+[[Sanction Type]]
+[[State]]
+[[User]]
 
 ##Controllers
 
