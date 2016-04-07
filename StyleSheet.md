@@ -113,7 +113,9 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ## 6. Routes
 + Nos resources, só deverão ser possíveis rotas que estejam prontas e estáveis. As rotas que não são possíveis devem ser filtradas utilizando o comando **only**.
-+ A síntaxe de rotas deve utilizar o símbolo **=>**, exemplo: **get '/signin' => 'sessions#new'
++ A síntaxe de rotas deve utilizar o símbolo **=>**, exemple: 
+![Exemple right](http://imageshack.com/a/img923/2185/PD1z0i.png)
+
 + Deverá ser utilizado aspas simples para os nomes
 
 ## 7. Hashs
@@ -121,7 +123,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ## 8. Curly Braces 
 + There always have to be one space after the beginning of the curly braces and one before finished. Exemple: 
-** user: { name: @user.name, email: @user.email } **
+![Exemple right](http://imageshack.com/a/img921/3299/wRRp0p.png)
 
 ## 9. Arrays (brackets)
 + There always have to be one space after a comma.
@@ -165,7 +167,7 @@ Exemple:
 + The comments should always start with a lowercase letter.
 + Always have be a space after the beginning of the comment.
 + Comments should only begin with a capital letter in the file header
-![Exemple of comments style]()    
+![Exemple of comments style](http://imageshack.com/a/img924/3408/g8NE9l.png)    
 + All the comments will use hash, including the multiple lines comments
 
 ## 16. Variables
