@@ -18,7 +18,7 @@
 * **search**
  * # Variable used to keep the result of a search of a enterprise.
 
-* ** enterprises**
+* **enterprises**
 
 *** per_page**
 
