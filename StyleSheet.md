@@ -27,6 +27,7 @@ João Guilherme|13/0011126
 2. [Inspirations for the patterns](#2-inspirations-for-the-patterns)
 3. [Indentação e padrões de texto](#3-indentação-e-padrões-de-texto)
 4. [Métodos](#4-métodos)
+4.1.[Parentheses use](#4.1-parentheses-use)
 5. [Strings](#5-strings)
 6. [Routes](#6-routes)
 7. [Hashs](#7-hashs)
@@ -64,7 +65,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
  2. Tab Width: **2**
  
 ## 4. Methods
-### Parentheses use:
+### 4.1. Parentheses use:
 
 + If the function doesn't receive parameters, there shouldn't be any use of parentheses.
 + In any case that the parameter utilizes a atribute hash, the parentheses should be used.(exemple: **email: @user.email**).
