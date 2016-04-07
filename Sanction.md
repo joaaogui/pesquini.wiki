@@ -19,16 +19,16 @@
   * Stores the final date of the sanctions.
 
  * **String process_number**
-  *
+  * .
 
  * **String sanction_organ**
-  *
+  * .
 
  * **Integer enterprise_id**
-  *
+  * .
 
  * **Integer sanction_type_id**
-  *
+  * .
 
  * **Integer state_id**
   * State that the enterprise receives the sanction
