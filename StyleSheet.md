@@ -139,34 +139,17 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ## 13. HTML Style
 + Always there must be a blanck space before and after a statement within the embedded-ruby.     
-
-        #right  
-        <div class = "search_from_enterprises">  
-          <h1>Ferramenta de busca</h1>  
-          <hr>  
-          <%= search_from_for @search do |f| %>  
-  
-        #wrong    
-        <div class = "search_from_enterprises">  
-          <h1>Ferramenta de busca</h1>  
-          <hr>  
-          <%=search_from_for @search do |f|%>  
+![Exemple of html embedded-ruby](http://imageshack.com/a/img922/4500/6Tj3nj.png)
      
 + The same valid standards for **.rb** files quoted before will  apply on **.html** files
 + In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content.   
-
-        #right    
-        <li><%= link_to 'users', users_path %></li>    
-
-        #wrong    
-        <li>  
-          <%= link_to 'users', users_path %>   
-        </li>
+![Exemple of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
 
 ## 14. Style of SASS/CSS
 + There should have one space before the curly braces. Exemple: 
 ** .users-new { padding: 40px; } **
 + The same style utilized in files .rb should be utilized in files .css and SASS.
+![Exemple of style of sass/css](http://imageshack.com/a/img924/8597/VOXVVs.png)
 
 ## 15. Style of the header
 + There should always be the name of the file.
@@ -181,7 +164,8 @@ Exemple:
 ## 16. Comments style
 + The comments should always start with a lowercase letter.
 + Always have be a space after the beginning of the comment.
-+ Comments should only begin with a capital letter in the file header  
++ Comments should only begin with a capital letter in the file header
+![Exemple of comments style]()  
 
 ## 17. Variables
 + The name of the variable should always represent what is stores  
