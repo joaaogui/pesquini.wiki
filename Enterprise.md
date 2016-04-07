@@ -25,17 +25,17 @@
 
 # Variables
 
-* String cnpj
- *
+* **String cnpj**
+ * .
 
-* String corporate_name
- *
+* **String corporate_name**
+ * .
 
-* Integer sanctions_count
- *
+* **Integer sanctions_count**
+ * .
 
-* Float payments_sum
- *
+* **Float payments_sum**
+ * .
 
 * sanction    
  * Stores the sanctions.
