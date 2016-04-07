@@ -17,12 +17,12 @@
 
 * search
  * # Variable used to keep the result of a search of a enterprise.
-* enterprises
-* per_page
-* page_num
-* enterprise
-* collection
-* payments
-* sanctions
-* payment_position
-* position
+*** enterprises**
+*** per_page**
+*** page_num**
+*** enterprise**
+*** collection**
+*** payments**
+*** sanctions**
+*** payment_position**
+*** position**
