@@ -1,5 +1,5 @@
 # Class
 
-# Method
+# Methods
 
-# Variable
+# Variables
