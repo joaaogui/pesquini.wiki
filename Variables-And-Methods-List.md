@@ -1,90 +1,53 @@
-
 #Variables And Methods List
 
-## Variables
 
-### Model
+### Variables And Methods of the *Controllers*
 
-#### User
-
-* String login
-*  String password_digest
-*  String remeber_token
-*  String type
-
-#### State
-
-* Integer code
-* String name
-* String abbreviation
-* s: Receives abbreviation.
-* states: Array of states.
-
-#### Enterprise
-
-* String cnpj
-* String corporate_name
-* Integer sanctions_count
-* Float payments_sum
-
-#### Payment
-
-* String identifier
-* String process_number
-* Float initial_value
-* Date sign_date
-* Date start_date
-* Date end_date
-* Integer Enterprise_id
-
-#### Sanction
-
-* Date initial_date
-* Date final_date
-* String process_number
-* String sanction_organ
-* Integer enterprise_id
-* Integer sanction_type_id
-* Integer state_id
-
-#### Sanction Type  
-
-### Controller
-
-#### Application Controller
-
-##### Class
-##### Methods
- 
-#### Enterprise Controller
-#### Session Controller
-#### Statistics Controller
-#### User Controller
-#### Welcome Controller
+[[Application Controller]]          
+[Entrepise Controller](https://github.com/TP12016/pesquini/wiki/enterprises_controller)     
+[Session Controller](https://github.com/TP12016/pesquini/wiki/sessions_controller)       
+[Statistics Controller](https://github.com/TP12016/pesquini/wiki/statistics_controller)         
+[User Controller](https://github.com/TP12016/pesquini/wiki/users_controller)              
+[Welcome Controller](https://github.com/TP12016/pesquini/wiki/welcome_controller)                           
          
 
 
-### Helpers
+### Helper
 
-#### Application Helper
-#### Session Helper
-
-### Parser
-
-#### Parser Cei Controller
-#### Parser Controller    
-#### Parser Payment Controller
-
+[Application Helper](https://github.com/TP12016/pesquini/wiki/application_helper)                  
+[Session Helper](https://github.com/TP12016/pesquini/wiki/sessions_helper)                
 
 ### Model
 
-#### Enterprise
-#### User
-#### Payment
-#### Sanction Type
+[Enterprise](https://github.com/TP12016/pesquini/wiki/enterprise)             
+[Payment](https://github.com/TP12016/pesquini/wiki/payment)        
+[Sanction](https://github.com/TP12016/pesquini/wiki/sanction)              
+[Sanction Type](https://github.com/TP12016/pesquini/wiki/sanction_type)         
+[State](https://github.com/TP12016/pesquini/wiki/state)       
+[User](https://github.com/TP12016/pesquini/wiki/user)                             
+              
+
+### Parser
+
+[Parser Cei Controller](https://github.com/TP12016/pesquini/wiki/parser_cei_controller)        
+[Parser Controller](https://github.com/TP12016/pesquini/wiki/parser_controller)            
+[Parser Payment Controller](https://github.com/TP12016/pesquini/wiki/parser_payment_controller)        
+
+***
+## RSpec
+***
+
+### Model
+
+[Enterprise](https://github.com/TP12016/pesquini/wiki/Enterprise_spec)                  
+[User](https://github.com/TP12016/pesquini/wiki/user_spec)                
+[Payment](https://github.com/TP12016/pesquini/wiki/Payment_spec)             
+[Sanction Type](https://github.com/TP12016/pesquini/wiki/Sanction_type_spec)                
 
 ### Helper
 
 
-#### Application Helper
-#### Session Helper                          
+[Application Helper](https://github.com/TP12016/pesquini/wiki/aplication_helper_spec)                 
+[Session Helper](https://github.com/TP12016/pesquini/wiki/session_helper_spec)                          
+
+***                        
