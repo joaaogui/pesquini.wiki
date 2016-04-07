@@ -37,19 +37,19 @@
 * **Float payments_sum**
  * .
 
-* sanction    
+* **sanction**    
  * Stores the sanctions.
 
-* payment   
+* **payment **  
  * Stores the payments.
 
-* enterprise_group  
+* **enterprise_group**  
  * Stores the enterprises group.
 
-* s
+* **s**
  * Stores the sanctions created.
 
-* e             
+* **e**             
  * Stores the enterprises created.
 
 
