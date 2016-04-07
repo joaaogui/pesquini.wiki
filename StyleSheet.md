@@ -28,7 +28,7 @@ João Guilherme|13/0011126
 3. [Indentação e padrões de texto](#3-indentação-e-padrões-de-texto)
 4. [Métodos](#4-métodos)
 
- > 4.1. [[Parentheses use:]]
+ > 4.1. [[41-parentheses-use]]
 
 5. [Strings](#5-strings)
 6. [Routes](#6-routes)
