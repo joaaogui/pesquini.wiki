@@ -8,8 +8,11 @@
 #### User
 
  String login
+
  String password_digest
+
  String remeber_token
+
  String type
 
 #### Enterprise
