@@ -14,23 +14,33 @@
 # Variables
  * **Date initial_date**
   * Stores the initial date of the sanctions.
+
  * **Date final_date**
   * Stores the final date of the sanctions.
+
  * **String process_number**
   *
+
  * **String sanction_organ**
   *
+
  * **Integer enterprise_id**
   *
+
  * **Integer sanction_type_id**
   *
+
  * **Integer state_id**
   * State that the enterprise receives the sanction
+
  * **years**
   * Stores the array of years.
+
  * **s**
   * Stores the process number of the sanction.
+
  * **total**
   * Is the number of total of sanctions.
+
  * **value**
   * Receive the percentage of the total.
