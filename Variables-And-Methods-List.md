@@ -1,10 +1,22 @@
 
 #Variables And Methods List
 
+## Variables
 
+### Model
 
-## Application
+#### User
 
+ String login
+ String password_digest
+ String remeber_token
+ String type
+
+#### Enterprise
+#### Payment
+#### Sanction
+#### Sanction Type  
+#### State
 ### Controller
 
 #### Application Controller
@@ -24,16 +36,6 @@
 
 #### Application Helper
 #### Session Helper
-
-### Model
-
-#### Enterprise
-#### Payment
-#### Sanction
-#### Sanction Type  
-#### State
-#### User
-              
 
 ### Parser
 
