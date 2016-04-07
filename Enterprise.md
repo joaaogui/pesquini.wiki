@@ -1,10 +1,10 @@
 # Methods
 
-    # Method that informs the last penalty.
-    def last_sanction
+* Method that informs the last penalty.
+  def last_sanction
 
-    # Method that informs the last payment received.
-    def last_payment
+* Method that informs the last payment received.
+  def last_payment
 
     # Method that tells whether there were payments after a penalty. 
     def payment_after_sanction?
