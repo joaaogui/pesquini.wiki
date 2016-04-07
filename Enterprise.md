@@ -25,7 +25,7 @@
 
 # Variables
 
-    **String cnpj**
+    *String cnpj*
 
     **String corporate_name**
     **Integer sanctions_count**
