@@ -1,10 +1,18 @@
 #Variables And Methods List
 
+## Models
 
-### Variables And Methods of the *Controllers*
+[[Enterprise]]
+[Payment](https://github.com/TP12016/pesquini/wiki/payment)        
+[Sanction](https://github.com/TP12016/pesquini/wiki/sanction)              
+[Sanction Type](https://github.com/TP12016/pesquini/wiki/sanction_type)         
+[State](https://github.com/TP12016/pesquini/wiki/state)       
+[User](https://github.com/TP12016/pesquini/wiki/user)   
+
+##Controllers
 
 [[Application Controller]]          
-[Entrepise Controller](https://github.com/TP12016/pesquini/wiki/enterprises_controller)     
+[Enterprise Controller](https://github.com/TP12016/pesquini/wiki/enterprises_controller)     
 [Session Controller](https://github.com/TP12016/pesquini/wiki/sessions_controller)       
 [Statistics Controller](https://github.com/TP12016/pesquini/wiki/statistics_controller)         
 [User Controller](https://github.com/TP12016/pesquini/wiki/users_controller)              
@@ -17,14 +25,7 @@
 [Application Helper](https://github.com/TP12016/pesquini/wiki/application_helper)                  
 [Session Helper](https://github.com/TP12016/pesquini/wiki/sessions_helper)                
 
-### Model
-
-[Enterprise](https://github.com/TP12016/pesquini/wiki/enterprise)             
-[Payment](https://github.com/TP12016/pesquini/wiki/payment)        
-[Sanction](https://github.com/TP12016/pesquini/wiki/sanction)              
-[Sanction Type](https://github.com/TP12016/pesquini/wiki/sanction_type)         
-[State](https://github.com/TP12016/pesquini/wiki/state)       
-[User](https://github.com/TP12016/pesquini/wiki/user)                             
+                          
               
 
 ### Parser
