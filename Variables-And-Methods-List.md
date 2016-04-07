@@ -7,19 +7,39 @@
 
 #### User
 
- String login
+* String login
+*  String password_digest
+*  String remeber_token
+*  String type
 
- String password_digest
+#### State
 
- String remeber_token
-
- String type
+* Integer code
+* String name
+* String abbreviation
+* s: Receives abbreviation.
+* states: Array of states.
 
 #### Enterprise
+
+* String cnpj
+* String corporate_name
+* Integer sanctions_count
+* Float payments_sum
+
 #### Payment
+
+* String identifier
+* String process_number
+* Float initial_value
+* Date sign_date
+* Date start_date
+* Date end_date
+* Integer Enterprise_id
+
 #### Sanction
 #### Sanction Type  
-#### State
+
 ### Controller
 
 #### Application Controller
