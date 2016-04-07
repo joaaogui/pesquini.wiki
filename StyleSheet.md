@@ -30,6 +30,7 @@ João Guilherme|13/0011126
 
  > 4.1. [Parentheses Use](#41-parentheses-use)  
  > 4.2. [Structure of comments in methods](#42-structure-of-comments-in-methods)
+ > 4.3. [Methods and Attributes private](#43-methods-and-attributes-private)
 
 5. [Strings](#5-strings)
 6. [Routes](#6-routes)
@@ -75,7 +76,8 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + Sempre que for chamado um método para o retorno da função (exemplo: **user.find(2).name**), deverá ser utilizado parênteses
 + Sempre que a ultima letra do nome do método for o carácter **=**, deverá ser utilizado parênteses. (Exemplo: **def current_user=(user))
 + Qualquer outro caso não citado, não deverá utilizar parênteses.
-+ Sempre deve haver uma quebra de linha antes e após o método    
++ Sempre deve haver uma quebra de linha antes e após o método 
+   
 ### 4.2. Structure of comments in methods    
 
 + Before a declaration of a method there must be a comment explaining the purpose of a method, what valeu he return and what variables he have    
@@ -86,6 +88,31 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
         Purpose: Explanation of the method  
         =end  
 
+### 4.3. Methods and Attributes private  
++ There should be a break line after a private declaration. 
++ There should be no indentation after a private statement.  
+  
+         #right  
+         private
+            
+         def
+  
+          ...
+  
+         end  
+              
+         #wrong  
+         private def
+  
+         ...    
+         end  
+         #Also wrong
+         private
+          def  
+         
+             ...
+       
+          end  
 
 ## 5. Strings
 + Sempre que na string for utilizado <b>#{ }</b>, deverá ser utilizado aspas dupla. Em qualquer outro caso, deverá ser utilizado aspas simples. Exemplos:
@@ -123,12 +150,14 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 * There should be no indentation after a private statement.
   
          #right  
-         private  
+         private
+            
          def
   
           ...
   
          end  
+              
          #wrong  
          private def
   
