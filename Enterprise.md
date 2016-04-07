@@ -1,7 +1,7 @@
 # Methods
 
 * def last_sanction
-** Method that informs the last penalty.
+ * Method that informs the last penalty.
 
 
 * Method that informs the last payment received.
