@@ -71,8 +71,8 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 ### 4.1. Parentheses use:
 
 + If the function doesn't receive parameters, there shouldn't be any use of parentheses.
-+ In any case that the parameter utilizes a atribute hash, the parentheses should be used.(exemple: **email: @user.email**).
-+ Sempre que for chamado um método para o retorno da função (exemplo: **user.find(2).name**), deverá ser utilizado parênteses
++ In any case that the parameter utilizes a atribute hash, the parentheses should be used.(example: **email: @user.email**).
++ Sempre que for chamado um método para o retorno da função (exemplo: **user.find(2).name**), deverá ser utilizado parênteses. Always that a method has been the return of a function (example: **user.fin(2).name**), should have parentheses.
 + Sempre que a ultima letra do nome do método for o carácter **=**, deverá ser utilizado parênteses. (Exemplo: **def current_user=(user))
 + Qualquer outro caso não citado, não deverá utilizar parênteses.
 + Sempre deve haver uma quebra de linha antes e após o método 
@@ -113,16 +113,16 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ## 6. Routes
 + Nos resources, só deverão ser possíveis rotas que estejam prontas e estáveis. As rotas que não são possíveis devem ser filtradas utilizando o comando **only**.
-+ A síntaxe de rotas deve utilizar o símbolo **=>**, exemple: 
-![Exemple right](http://imageshack.com/a/img923/2185/PD1z0i.png)
++ A síntaxe de rotas deve utilizar o símbolo **=>**, example: 
+![Example right](http://imageshack.com/a/img923/2185/PD1z0i.png)
 
-+ Deverá ser utilizado aspas simples para os nomes
++ Should be used single quotes for the names.
 
 ## 7. Hashs
-+ The hash should always be accessed through two point **:**, rather than **=>. Exemple: **get :index, user: @user**
++ The hash should always be accessed through two point **:**, rather than **=>. Example: **get :index, user: @user**
 
 ## 8. Curly Braces 
-+ There always have to be one space after the beginning of the curly braces and one before finished. Exemple: 
++ There always have to be one space after the beginning of the curly braces and one before finished. Example: 
 ![Exemple right](http://imageshack.com/a/img921/3299/wRRp0p.png)
 
 ## 9. Arrays (brackets)
@@ -135,23 +135,23 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + In the declaration of a class, there must always be a blank line after the declaration and before closing the class.
 + There should always be a blank line before and after the inheritance specification 
 
-![Exemple right](http://imageshack.com/a/img923/6003/uAOFDb.png)
+![Example right](http://imageshack.com/a/img923/6003/uAOFDb.png)
 
-![Exemple wrong](http://imageshack.com/a/img923/267/Ji5BEG.png)  
+![Example wrong](http://imageshack.com/a/img923/267/Ji5BEG.png)  
 
 ## 12. HTML Style
 + Always there must be a blanck space before and after a statement within the embedded-ruby.     
-![Exemple of html embedded-ruby](http://imageshack.com/a/img922/4500/6Tj3nj.png)
+![Example of html embedded-ruby](http://imageshack.com/a/img922/4500/6Tj3nj.png)
      
 + The same valid standards for **.rb** files quoted before will  apply on **.html** files
 + In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content.   
-![Exemple of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
+![Example of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
 
 ## 13. Style of SASS/CSS
 + There should have one space before the curly braces. Exemple: 
 ** .users-new { padding: 40px; } **
 + The same style utilized in files .rb should be utilized in files .css and SASS.
-![Exemple of style of sass/css](http://imageshack.com/a/img924/8597/VOXVVs.png)
+![Example of style of sass/css](http://imageshack.com/a/img924/8597/VOXVVs.png)
 
 ## 14. Style of the header
 + There should always be the name of the file.
@@ -160,14 +160,14 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + There should always be the name of the file.
 + There should always be the name of the university.
 
-Exemple:
-![Exemple of the Header](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
+Example:
+![Example of the Header](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
 
 ## 15. Comments style
 + The comments should always start with a lowercase letter.
 + Always have be a space after the beginning of the comment.
 + Comments should only begin with a capital letter in the file header
-![Exemple of comments style](http://imageshack.com/a/img924/3408/g8NE9l.png)    
+![Example of comments style](http://imageshack.com/a/img924/3408/g8NE9l.png)    
 + All the comments will use hash, including the multiple lines comments
 
 ## 16. Variables
@@ -176,8 +176,8 @@ Exemple:
 + Variables must always be initialized after declared 
 + Variables should be used for only **one** purpose  
 
-Exemple:
-![Exemple of variables](http://imageshack.com/a/img923/7558/UqpPqe.png)  
+Example:
+![Example of variables](http://imageshack.com/a/img923/7558/UqpPqe.png)  
 
 ## 17. Conditional Structure  
 + The program flow must be clear, putting the normal flow on the **if** statement and the alternative in **else**  
