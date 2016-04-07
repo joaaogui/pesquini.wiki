@@ -26,6 +26,7 @@
 # Variables
 
     **String cnpj**
+
     **String corporate_name**
     **Integer sanctions_count**
     **Float payments_sum**
