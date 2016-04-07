@@ -15,5 +15,5 @@
 * def self.enterprise_position(enterprise)
  * Method that organizes the companies position amount of sanctions. 
 
-*def self.most_sanctioned_ranking  
+* def self.most_sanctioned_ranking  
  * Method shows that the most sanctioned companies.
