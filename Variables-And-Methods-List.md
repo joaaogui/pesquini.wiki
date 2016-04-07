@@ -53,19 +53,19 @@
 
 ### Model
 
-* [[[Enterprise]]
+* [[Enterprise (RSpec)]]
 
-* [[[User]]   
+* [[User (RSpec)]]   
  
-* [[Payment]]
+* [[Payment (RSpec)]]
 
-* [[Sanction Type]]             
+* [[Sanction (RSpec)]]             
 
 ### Helper
 
 
-* [[Application Helper]]
+* [[Application Helper (RSpec)]]
 
-* [[Session Helper]]                      
+* [[Session Helper (RSpec)]]                      
 
 ***                        
