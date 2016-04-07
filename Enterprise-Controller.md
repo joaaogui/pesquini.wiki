@@ -16,7 +16,7 @@
 # Variables
 
 * **search**
- * # Variable used to keep the result of a search of a enterprise.
+ * Variable used to keep the result of a search of a enterprise.
 
 * **enterprises**
 
