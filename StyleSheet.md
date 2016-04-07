@@ -29,7 +29,8 @@ João Guilherme|13/0011126
 4. [Métodos](#4-métodos)
 
  > 4.1. [Parentheses Use](#41-parentheses-use)   
- > 4.2. [Methods and Attributes private](#42-methods-and-attributes-private)
+ > 4.2. [Methods and Attributes private](#42-methods-and-attributes-private)  
+ > 4.3. [Return value](#43-return-value)  
 
 5. [Strings](#5-strings)
 6. [Routes](#6-routes)
@@ -102,7 +103,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
        
           end  
 
-4.3. Return value    
+### 4.3. Return value    
 + Whenever a method return any type of value there must use the return statement     
 
 ## 5. Strings
