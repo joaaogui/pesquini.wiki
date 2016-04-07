@@ -175,7 +175,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + There should always be the name of the file.
 + There should always be the name of the university.
 
-Exemplo:
+Exemple:
 ![Exemple of the Header](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
 
 ## 16. Comments style
@@ -188,8 +188,6 @@ Exemplo:
 + Composite variables names should use snake case  
 + Variables must always be initialized after declared 
 + Variables should be used for only **one** purpose  
- 
-          #right  
-          @@states_list = State.all_states  
-          #wrong  
-          @@sl = State.allstates  
+
+Exemple:
+![Exemple of variables](https://imageshack.com/i/pnUqpPqep)
