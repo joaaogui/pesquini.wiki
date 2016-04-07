@@ -25,13 +25,13 @@
 
 Variables
 
- String cnpj
- String corporate_name
- Integer sanctions_count
- Float payments_sum
- sanction    # Variable tha keeps the sanction type data..
- payment     # Variable tha keeps the payment type data..
- enterprise_group    # Varible tha keeps the enterprise data.
- s             # Variable that keeps the sanction new created.
- e             # Variable that keeps the enterprise new created.
+    String cnpj
+    String corporate_name
+    Integer sanctions_count
+    Float payments_sum
+    sanction    # Variable tha keeps the sanction type data..
+    payment     # Variable tha keeps the payment type data..
+    enterprise_group    # Varible tha keeps the enterprise data.
+    s             # Variable that keeps the sanction new created.
+    e             # Variable that keeps the enterprise new created.
 
