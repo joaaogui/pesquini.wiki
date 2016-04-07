@@ -28,9 +28,8 @@ João Guilherme|13/0011126
 3. [Indentação e padrões de texto](#3-indentação-e-padrões-de-texto)
 4. [Métodos](#4-métodos)
 
- > 4.1. [Parentheses Use](#41-parentheses-use)  
- > 4.2. [Structure of comments in methods](#42-structure-of-comments-in-methods)
- > 4.3. [Methods and Attributes private](#43-methods-and-attributes-private)
+ > 4.1. [Parentheses Use](#41-parentheses-use)   
+ > 4.2. [Methods and Attributes private](#42-methods-and-attributes-private)
 
 5. [Strings](#5-strings)
 6. [Routes](#6-routes)
@@ -39,12 +38,11 @@ João Guilherme|13/0011126
 9. [Arrays (Colchetes)](#9-arrays-colchetes)
 10. [Migrates](#10-migrates)
 11. [Structure of Classes](#11-structure-of-classes)
-12. [Methods and Attributes private](#12-methods-and-attributes-private)
-13. [HTML Style](#13-html-style)
-14. [Style of SASS/CSS](#14-style-of-sass/css)
-15. [Style of the header](#15-style-of-the-header)
-16. [Comments style](#16-comments-style)
-17. [Variables](#17-variables)
+12. [HTML Style](#12-html-style)
+13. [Style of SASS/CSS](#13-style-of-sass/css)
+14. [Style of the header](#14-style-of-the-header)
+15. [Comments style](#15-comments-style)
+16. [Variables](#16-variables)
 
 ## 1. Introduction
 
@@ -77,18 +75,8 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + Sempre que a ultima letra do nome do método for o carácter **=**, deverá ser utilizado parênteses. (Exemplo: **def current_user=(user))
 + Qualquer outro caso não citado, não deverá utilizar parênteses.
 + Sempre deve haver uma quebra de linha antes e após o método 
-   
-### 4.2. Structure of comments in methods    
-
-+ Before a declaration of a method there must be a comment explaining the purpose of a method, what valeu he return and what variables he have    
-
-        =begin  
-        Name: Name of the method  
-        Variables: List with the name of the variables
-        Purpose: Explanation of the method  
-        =end  
-
-### 4.3. Methods and Attributes private  
+  
+### 4.2. Methods and Attributes private  
 + There should be a break line after a private declaration. 
 + There should be no indentation after a private statement.  
   
@@ -143,35 +131,9 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 ![Exemple right](http://imageshack.com/a/img923/6003/uAOFDb.png)
 
-![Exemple wrong](http://imageshack.com/a/img923/267/Ji5BEG.png)
+![Exemple wrong](http://imageshack.com/a/img923/267/Ji5BEG.png)  
 
-## 12. Methods and Attributes private
-+ There should be a break line after a private declaration.
-* There should be no indentation after a private statement.
-  
-         #right  
-         private
-            
-         def
-  
-          ...
-  
-         end  
-              
-         #wrong  
-         private def
-  
-         ...    
-         end  
-         #Also wrong
-         private
-          def  
-         
-             ...
-       
-          end
-
-## 13. HTML Style
+## 12. HTML Style
 + Always there must be a blanck space before and after a statement within the embedded-ruby.     
 ![Exemple of html embedded-ruby](http://imageshack.com/a/img922/4500/6Tj3nj.png)
      
@@ -179,13 +141,13 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content.   
 ![Exemple of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
 
-## 14. Style of SASS/CSS
+## 13. Style of SASS/CSS
 + There should have one space before the curly braces. Exemple: 
 ** .users-new { padding: 40px; } **
 + The same style utilized in files .rb should be utilized in files .css and SASS.
 ![Exemple of style of sass/css](http://imageshack.com/a/img924/8597/VOXVVs.png)
 
-## 15. Style of the header
+## 14. Style of the header
 + There should always be the name of the file.
 + There should always be the purpose of the file.
 + There should always be the nome of the license. 
@@ -195,13 +157,13 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 Exemple:
 ![Exemple of the Header](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
 
-## 16. Comments style
+## 15. Comments style
 + The comments should always start with a lowercase letter.
 + Always have be a space after the beginning of the comment.
 + Comments should only begin with a capital letter in the file header
 ![Exemple of comments style]()  
 
-## 17. Variables
+## 16. Variables
 + The name of the variable should always represent what is stores  
 + Composite variables names should use snake case  
 + Variables must always be initialized after declared 
