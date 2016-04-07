@@ -3,7 +3,7 @@
 ## Models
 
 [[Enterprise]]
-[Payment](https://github.com/TP12016/pesquini/wiki/payment)        
+[[Payment]]
 [Sanction](https://github.com/TP12016/pesquini/wiki/sanction)              
 [Sanction Type](https://github.com/TP12016/pesquini/wiki/sanction_type)         
 [State](https://github.com/TP12016/pesquini/wiki/state)       
