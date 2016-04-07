@@ -165,7 +165,8 @@ Exemple:
 + The comments should always start with a lowercase letter.
 + Always have be a space after the beginning of the comment.
 + Comments should only begin with a capital letter in the file header
-![Exemple of comments style]()  
+![Exemple of comments style]()    
++ All the comments will use hash, including the multiple lines comments
 
 ## 16. Variables
 + The name of the variable should always represent what is stores  
