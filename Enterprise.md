@@ -37,19 +37,19 @@
 * Float payments_sum
  *
 
-* sanction    # Variable that keeps the sanction type data.
- *
+* sanction    
+ * Stores the sanctions.
 
-* payment    # Variable that keeps the payment type data.
- *
+* payment   
+ * Stores the payments.
 
-* enterprise_group  # Variable that keeps the enterprise data.
- *
+* enterprise_group  
+ * Stores the enterprises group.
 
-* s             # Variable that keeps the sanction new created.
- *
+* s
+ * Stores the sanctions created.
 
-* e             # Variable that keeps the enterprise new created.
- *
+* e             
+ * Stores the enterprises created.
 
 
