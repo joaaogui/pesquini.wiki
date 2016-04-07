@@ -20,12 +20,12 @@
 
 * **enterprises**
 
-*** per_page**
+* **per_page**
 
-*** page_num**
-*** enterprise**
-*** collection**
-*** payments**
-*** sanctions**
-*** payment_position**
-*** position**
+* **page_num**
+* **enterprise**
+* **collection**
+* **payments**
+* **sanctions**
+* **payment_position**
+* **position**
