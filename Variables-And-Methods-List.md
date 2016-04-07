@@ -2,17 +2,17 @@
 
 ## Models
 
-[[Enterprise]]
+* [[Enterprise]]
 
-[[Payment]]
+* [[Payment]]
 
-[[Sanction]]
+* [[Sanction]]
 
-[[Sanction Type]]
+* [[Sanction Type]]
 
-[[State]]
+* [[State]]
 
-[[User]]
+* [[User]]
 
 ##Controllers
 
