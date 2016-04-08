@@ -5,7 +5,7 @@
 * **def self.all_states**
  * Returns all the initials from all the states.
 
-* **def refresh! **
+* **def refresh!**
  * Refresh the enterprises by state.
 
 # Variables
