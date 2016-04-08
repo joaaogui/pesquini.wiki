@@ -42,7 +42,10 @@ João Guilherme|13/0011126
 12. [HTML Style](#12-html-style)
 13. [Style of SASS/CSS](#13-style-of-sass/css)
 14. [Style of the header](#14-style-of-the-header)
-15. [Comments style](#15-comments-style)
+15. [Comments style](#15-comments-style)    
+
+ >15.1. [Important comments](#151-important-comments)  
+
 16. [Variables](#16-variables)
 
 ## 1. Introduction
@@ -168,7 +171,21 @@ Example:
 + Always have be a space after the beginning of the comment.
 + Comments should only begin with a capital letter in the file header
 ![Example of comments style](http://imageshack.com/a/img924/3408/g8NE9l.png)    
-+ All the comments will use hash, including the multiple lines comments
++ All the comments will use hash, including the multiple lines comments  
+
+### 15.1 Important comment
++Important comments should be write between 30 **#** characters  
+
+        #right   
+        
+        ##############################  
+        # Important Comment  
+        ##############################  
+  
+        #wrong  
+        
+        #Important Comment    
+
 
 ## 16. Variables
 + The name of the variable should always represent what is stores  
