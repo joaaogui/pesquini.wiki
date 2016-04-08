@@ -174,7 +174,7 @@ Example:
 + All the comments will use hash, including the multiple lines comments  
 
 ### 15.1 Important comment
-+Important comments should be write between 30 **#** characters  
++ Important comments should be write between 30 **#** characters    
 
         #right   
         
