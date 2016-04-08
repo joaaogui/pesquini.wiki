@@ -46,7 +46,9 @@ João Guilherme|13/0011126
 
  >15.1. [Important comments](#151-important-comments)  
 
-16. [Variables](#16-variables)
+16. [Variables](#16-variables)  
+17. [Conditional Structure](#17-conditional-structure)   
+18. [Block](#18-block)    
 
 ## 1. Introduction
 
@@ -173,7 +175,7 @@ Example:
 ![Example of comments style](http://imageshack.com/a/img924/3408/g8NE9l.png)    
 + All the comments will use hash, including the multiple lines comments  
 
-### 15.1 Important comment
+### 15.1 Important comments
 + Important comments should be write between 30 **#** characters    
 
         #right   
