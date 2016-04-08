@@ -68,16 +68,16 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
  2. Tab Width: **2**
  
 ## 4. Methods
-### 4.1. Parentheses use:
+###   4.1. Parentheses use:
 
 + If the function doesn't receive parameters, there shouldn't be any use of parentheses.
 + In any case that the parameter utilizes a atribute hash, the parentheses should be used.(example: **email: @user.email**).
-+ Sempre que for chamado um método para o retorno da função (exemplo: **user.find(2).name**), deverá ser utilizado parênteses. Always that a method has been the return of a function (example: **user.fin(2).name**), should have parentheses.
-+ Sempre que a ultima letra do nome do método for o carácter **=**, deverá ser utilizado parênteses. (Exemplo: **def current_user=(user))
-+ Qualquer outro caso não citado, não deverá utilizar parênteses.
-+ Sempre deve haver uma quebra de linha antes e após o método 
++ Always that a method has been the return of a function (example: **user.find(2).name**), should have parentheses.
++ When the last character of a method is an  _**=**_  there must be use of parentheses (Exemplo: **def current_user=(user))
++ There must always be a break line before and after a method  
++ Any case not mentioned before should not use parentheses  
   
-### 4.2. Methods and Attributes private  
+###   4.2. Methods and Attributes private  
 + There should be a break line after a private declaration. 
 + There should be no indentation after a private statement.  
   
@@ -103,17 +103,17 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
        
           end  
 
-### 4.3. Return value    
+###   4.3. Return value    
 + Whenever a method return any type of value there must use the return statement     
 
 ## 5. Strings
-+ Sempre que na string for utilizado <b>#{ }</b>, deverá ser utilizado aspas dupla. Em qualquer outro caso, deverá ser utilizado aspas simples. Exemplos:
++ In a string, every #{} must be used between double quotes. In the other cases it should use single quotes   Exemplos:
 1. **"#{@user.name}"**
 2. **'Invalid Combination.'**
 
 ## 6. Routes
-+ Nos resources, só deverão ser possíveis rotas que estejam prontas e estáveis. As rotas que não são possíveis devem ser filtradas utilizando o comando **only**.
-+ A síntaxe de rotas deve utilizar o símbolo **=>**, example: 
++ Resources should only be stable routes. The ones that are not, should be filtered using the **only** command
++ The routes syntax must use the _**=>**_ symbol   example: 
 ![Example right](http://imageshack.com/a/img923/2185/PD1z0i.png)
 
 + Should be used single quotes for the names.
