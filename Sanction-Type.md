@@ -14,4 +14,4 @@
  * Stores the sanction types.
 
 * **s**            
- *Stores the sanction .
+ * Stores the sanction .
