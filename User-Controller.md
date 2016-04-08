@@ -3,7 +3,6 @@
 * Manipulates the user model.
 
 # Methods
-.
 * **def new**
  * Makes a new user
 
