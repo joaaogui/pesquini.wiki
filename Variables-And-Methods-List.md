@@ -46,26 +46,3 @@
 * [[Parser Controller]]
 
 * [[Parser Payment Controller]]      
-
-***
-## RSpec
-***
-
-### Model
-
-* [[Enterprise (RSpec)]]
-
-* [[User (RSpec)]]   
- 
-* [[Payment (RSpec)]]
-
-* [[Sanction (RSpec)]]             
-
-### Helper
-
-
-* [[Application Helper (RSpec)]]
-
-* [[Session Helper (RSpec)]]                      
-
-***                        
