@@ -12,24 +12,24 @@
 * **p**
  * Stores the payment found.
 
-* String identifier
+* **String identifier**
  * Stores the id of the payment.
 
-* String process_number
+* **String process_number**
  * Stores the process number of the payment 
 
-* Float initial_value
+* **Float initial_value**
  * Stores the initial value of the payment
 
-* Date sign_date
+* **Date sign_date**
  * Stores the sign date of the payment.
 
-* Date start_date
+* **Date start_date**
  * Stores the start date of the payment.
 
-* Date end_date
+* **Date end_date**
  * Stores the end date 
 
-* Integer Enterprise_id
+* **Integer Enterprise_id**
  * Stores the id of the enterprise that received the payment. 
 
