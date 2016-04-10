@@ -15,3 +15,15 @@
 
 * **s**            
  * Stores the sanction .
+
+* **String description**            
+ * Stores the description about the type of the sanction.
+
+* **String legal_foundation**            
+ * Laws about the sanction type.
+
+* **String foundation_description**            
+ * Description about the foundation.
+
+* **String foundation_description**            
+ * Description about the foundation.
