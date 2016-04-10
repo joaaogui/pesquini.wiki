@@ -201,7 +201,7 @@ Example:
 ## 17. Conditional Structure  
 + The program flow must be clear, putting the normal flow on the **if** statement and the alternative in **else**  
 + For every _**if**_ there must be one _**else**_. If the _**else**_ doesn't do anything you must put a comment
-_/*nothing to do*/_   
+_/*# nothing to do*/_   
 
 ## 18. Block  
 + Block should always use _**do** ....  **end**_ instead of keys     
