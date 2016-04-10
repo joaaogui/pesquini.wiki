@@ -25,8 +25,8 @@ João Guilherme|13/0011126
 ## Sumary
 1. [Introduction](#1-introduction)
 2. [Inspirations for the patterns](#2-inspirations-for-the-patterns)
-3. [Indentação e padrões de texto](#3-indentação-e-padrões-de-texto)
-4. [Métodos](#4-métodos)
+3. [Identation and text patterns](#3-identation-and-text-patterns)
+4. [Methods](#4-methods)
 
  > 4.1. [Parentheses Use](#41-parentheses-use)   
  > 4.2. [Methods and Attributes private](#42-methods-and-attributes-private)  
@@ -44,8 +44,8 @@ João Guilherme|13/0011126
 14. [Style of the header](#14-style-of-the-header)
 15. [Comments style](#15-comments-style)    
 
- >15.1. [Important comments](#151-important-comments)  
-
+ >15.1. [Important comments](#151-important-comments)    
+  
 16. [Variables](#16-variables)  
 17. [Conditional Structure](#17-conditional-structure)   
 18. [Block](#18-block)    
@@ -76,9 +76,13 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 ###   4.1. Parentheses use:
 
 + If the function doesn't receive parameters, there shouldn't be any use of parentheses.
-+ In any case that the parameter utilizes a atribute hash, the parentheses should be used.(example: **email: @user.email**).
++ In any case that the parameter utilizes a atribute hash, the parentheses should be used  
+
+          email: @user.email  
+  
 + Always that a method has been the return of a function (example: **user.find(2).name**), should have parentheses.
-+ When the last character of a method is an  _**=**_  there must be use of parentheses (Exemplo: **def current_user=(user))
++ When the last character of a method is an  _**=**_  there must be use of parentheses   
+![Example method_1](https://www.imageshack.us/i/poEf1XVlp)  
 + There must always be a break line before and after a method  
 + Any case not mentioned before should not use parentheses  
   
