@@ -1,6 +1,6 @@
 # Class
  
-* Does the parser with the file in the csv format.
+* Does the parser of payment with the file in the csv format.
 
 # Method
 
