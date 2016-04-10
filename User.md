@@ -12,5 +12,14 @@
 
 # Variables
 
-* **validates**   
- * Receives the validation information.
+* **String login**   
+ * User name.
+
+* **String password_digest**   
+ * Password of the user, encrypted.
+
+* **String remeber_token**   
+ * Unique token for each session of the user.
+
+* **String type**   
+ * Type of user, common user and administrator. 
