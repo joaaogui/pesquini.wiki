@@ -1,5 +1,7 @@
 # Class
 
+* This class stores all the information about the types of sanctions used.
+
 # Methods
 
 * **def self.all_sanction_types**
