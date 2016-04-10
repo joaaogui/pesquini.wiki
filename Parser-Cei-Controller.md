@@ -30,15 +30,6 @@
 
 # Variable
 
-* **filename**    
- * Stores the .csv file.
-
-* **sanction_type** 
- * Stores the sanction type.
-
-* **state**         
- * Stores the state.
-
 * **enterprise**    
  * Stores the enterprise.
 
@@ -53,3 +44,13 @@
  
 * **c**             
  * Stores all the data from the parser.
+
+* **filename**    
+ * Stores the .csv file.
+
+* **sanction_type** 
+ * Stores the sanction type.
+
+* **state**         
+ * Stores the state.
+
