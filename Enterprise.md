@@ -26,16 +26,16 @@
 # Variables
 
 * **String cnpj**
- * .
+ * Keeps the _CNPJ_ of the enterprise.
 
 * **String corporate_name**
- * .
+ * Stores the Corporate Name of the enterprise.
 
 * **Integer sanctions_count**
- * .
+ * Stores the count of sanctions of the enterprise.
 
 * **Float payments_sum**
- * .
+ * Stores the sum of payments received by the enterprise.
 
 * **sanction**    
  * Stores the sanctions.
