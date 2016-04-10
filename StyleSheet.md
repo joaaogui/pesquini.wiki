@@ -82,7 +82,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
   
 + Always that a method has been the return of a function (example: **user.find(2).name**), should have parentheses.
 + When the last character of a method is an  _**=**_  there must be use of parentheses   
-![Example method_1](https://www.imageshack.us/i/poEf1XVlp)  
+![Example method_1](https://www.imageshack.us/i/poEf1XVlp.png)  
 + There must always be a break line before and after a method  
 + Any case not mentioned before should not use parentheses  
   
