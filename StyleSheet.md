@@ -204,4 +204,6 @@ Example:
 _/*# nothing to do*/_   
 
 ## 18. Block  
-+ Block should always use _**do** ....  **end**_ instead of keys     
++ Block should always use _**do** ....  **end**_ instead of keys   
+
+![Block Example](http://imageshack.com/a/img921/3788/MbyyHO.png)
