@@ -1,5 +1,7 @@
 # Class
 
+* This class contains all the information about the States
+
 # Methods
 
 * **def self.all_states**
@@ -10,8 +12,17 @@
 
 # Variables
 
-* **states**    
- * Stores the states data.
+* **Integer code**
+ * Stores the code of the state.
 
-* **s**             
- * Stores the sanction.
+* **String name**
+ * Stores the name of the state
+
+* **String abbreviation**
+ * Stores the abbreviation for the state
+
+* **s** 
+ * Receives abbreviation.
+
+* states
+ * Array of states.
