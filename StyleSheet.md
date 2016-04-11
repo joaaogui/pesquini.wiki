@@ -129,7 +129,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + Should be used single quotes for the names.
 
 ## 7. Hashs
-+ The hash should always be accessed through two point **:**, rather than **=>.  
++ The hash should always be accessed through two point **:**, rather than **=>**.    
   
         get :index, user: @user  
 
