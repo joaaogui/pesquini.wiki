@@ -33,6 +33,8 @@
 
 # Variables 
 
+## Global Variables
+
 * **@@states_list**          
  * List that saves all the states.
 
