@@ -116,9 +116,10 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + Whenever a method return any type of value there must use the return statement     
 
 ## 5. Strings
-+ In a string, every #{} must be used between double quotes. In the other cases it should use single quotes   Exemplos:
-1. **"#{@user.name}"**
-2. **'Invalid Combination.'**
++ In a string, every #{} must be used between double quotes. In the other cases it should use single quotes     
+  
+        "#{@user.name}"  
+        'Invalid Combination.'    
 
 ## 6. Routes
 + Resources should only be stable routes. The ones that are not, should be filtered using the **only** command
@@ -128,7 +129,9 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + Should be used single quotes for the names.
 
 ## 7. Hashs
-+ The hash should always be accessed through two point **:**, rather than **=>. Example: **get :index, user: @user**
++ The hash should always be accessed through two point **:**, rather than **=>.  
+  
+        get :index, user: @user  
 
 ## 8. Curly Braces 
 + There always have to be one space after the beginning of the curly braces and one before finished. Example: 
