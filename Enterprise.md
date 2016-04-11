@@ -32,13 +32,13 @@
  * Stores the Corporate Name of the enterprise.
 
 * **Integer sanctions_count**
- * Stores the count of sanctions of the enterprise.
+ * Stores the number of sanctions of the enterprise.
 
 * **Float payments_sum**
  * Stores the sum of payments received by the enterprise.
 
 * **sanction**    
- * Stores the sanctions.
+ * Stores the sanctions relationated to each enterprise.
 
 * **payment**  
  * Stores the payments.
