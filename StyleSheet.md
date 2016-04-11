@@ -154,8 +154,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 ## 12. HTML Style
 + Always there must be a blanck space before and after a statement within the embedded-ruby.     
 ![Example of html embedded-ruby](http://imageshack.com/a/img922/4500/6Tj3nj.png)
-     
-+ The same valid standards for **.rb** files quoted before will  apply on **.html** files
+       
 + In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content.   
 ![Example of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
 
