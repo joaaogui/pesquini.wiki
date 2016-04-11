@@ -159,8 +159,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 ![Example of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
 
 ## 13. Style of SASS/CSS
-+ There should have one space before the curly braces. Exemple: 
-** .users-new { padding: 40px; } **
++ There should have one space before the curly braces.  
 + The same style utilized in files .rb should be utilized in files .css and SASS.
 ![Example of style of sass/css](http://imageshack.com/a/img924/8597/VOXVVs.png)
 
@@ -168,7 +167,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + There should always be the name of the file.
 + There should always be the purpose of the file.
 + There should always be the nome of the license. 
-+ There should always be the name of the file.
++ There should always be the name of the group.
 + There should always be the name of the university.
 
 Example:
