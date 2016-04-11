@@ -21,14 +21,14 @@
 
 # Variables
 
-* **user.update_attribute**   
- * Update the user credentials.
+* **user**   
+ * Stores user information.
 
-* **self.current_user**     
- * See if the user that's logged in is the right user. 
+* **current_user**     
+ * Stores user that is logged in. 
 
 * **remember_token**     
  * Stores the token of the login.
 
-* **cookies.permanent**  
- * Make sure that the user token are not logged out of the system.
+* **cookies**  
+ * Makes sure that the users token are not logged out of the system.
