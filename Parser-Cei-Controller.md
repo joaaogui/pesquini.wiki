@@ -14,16 +14,16 @@
  * Imports the parser file.
 
 * **def build_state( row_data )**
- * Builds the state. 
+ * Takes the value regarding the state from the file and puts it on a variable.
 
 * **def build_sanction_type( row_data )**
- * Builds the sanction_type.
+ * Takes the value regarding the sanction type from the file and puts it on a variable.
 
 * **def build_enterprise( row_data )**
- * Builds the enterprise.
+ * Takes the value regarding the enterprise from the file and puts it on a variable.
 
 * **def build_sanction( row_data, sanction_type, state, enterprise )**
- * Builds the sanction.
+ * Takes the value regarding the sanction from the file and puts it on a variable.
     
 * **def check_and_save( c )**
  * Checks and save the data from the file.
