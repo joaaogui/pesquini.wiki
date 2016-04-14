@@ -213,3 +213,13 @@ _/*# nothing to do*/_
 + Block should always use _**do** ....  **end**_ instead of keys   
 
 ![Block Example](http://imageshack.com/a/img921/3788/MbyyHO.png)
+
+## 19. Errors Handling
++ The errors handling will be dealt with throw and catch, where catch is a function that , if there is a throw with that label , returns the value of the throw throw linked.
++ Use assertive's to test the code in development time.
+
+## 20. Explicit groupings
++ The project is using the MVC design pattern, so new files must be organized in it's relevant folder. 
+
+![Block Example](http://imageshack.com/a/img921/8673/EFTiEt.png)
+
