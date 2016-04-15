@@ -5,7 +5,7 @@
 # Method
 
 * **def check_value( text )**
- * Checks the valeu. 
+ * Checks the value of the payment taken of the file. 
 
 * **def import()** 
  * Imports the parser file.
