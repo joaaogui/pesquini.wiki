@@ -233,5 +233,7 @@ _/*# nothing to do*/_
 
 + The curly brace should be opened in the same line.
 
++ there should be a space after the celaration of the classe and the opening of the curly braces.
+
 ![javascript 2](http://i.imgur.com/egXCcs8.png)
 
