@@ -227,11 +227,11 @@ _/*# nothing to do*/_
 
 + There should be a space after the definitions of the name of the class.
 
-!(http://i.imgur.com/KXwMB2a.png)
+![javascript 1](http://i.imgur.com/KXwMB2a.png)
 
 + After a conditional structure curly brace, there should be a space, in the closing and in the opening of the structure.
 
 + The curly brace should be opened in the same line.
 
-!(http://i.imgur.com/egXCcs8.png)
+![javascript 2](http://i.imgur.com/egXCcs8.png)
 
