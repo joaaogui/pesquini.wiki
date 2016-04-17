@@ -235,5 +235,4 @@ _/*# nothing to do*/_
 
 + there should be a space after the celaration of the classe and the opening of the curly braces.
 
-![javascript 2](http://i.imgur.com/egXCcs8.png)
-
+![javascript 2](http://imageshack.com/a/img923/2761/BEe4dQ.png)
