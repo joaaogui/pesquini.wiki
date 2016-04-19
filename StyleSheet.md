@@ -1,6 +1,7 @@
- Universidade de Brasília - FGA
- Disciplina: Técnicas de Programação Turma: A - 1/2016
- Professor: Maurício Serrano
+* Universidade de Brasília - FGA
+* Disciplina: Técnicas de Programação 
+* Turma: A - 1/2016
+* Professor: Maurício Serrano
 
 ### Revision History
 Date|Version|Description|Author
@@ -162,6 +163,8 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + There should have one space before the curly braces.  
 + The same style utilized in files .rb should be utilized in files .css and SASS.
 ![Example of style of sass/css](http://imageshack.com/a/img924/8597/VOXVVs.png)
++ There should be a space after the definitions made
+![css1](http://i.imgur.com/73g8tTH.png)
 
 ## 14. Style of the header
 + There should always be the name of the file.
