@@ -218,7 +218,7 @@ _/*# nothing to do*/_
 ![Block Example](http://imageshack.com/a/img921/3788/MbyyHO.png)
 
 ## 19. Errors Handling
-+ The errors handling will be dealt with throw and catch, where catch is a function that , if there is a throw with that label , returns the value of the throw throw linked.
++ The errors handling will be dealt with the gem 'Preconditions', this gem provides a simple set of methods for checking arguments being passed into a method. 
 + Use assertive's to test the code in development time.
 
 ## 20. Explicit groupings
