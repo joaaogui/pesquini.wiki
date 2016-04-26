@@ -159,7 +159,7 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content.   
 ![Example of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
 
-+ There should be a blank line after a 'div' statement. And one before the end of it.
++ There should be a blank line after a 'div' statement, only if the statement is the first of the file. And one before the end of it.
 
 + There should be a blank line before and after a if-else.
 
