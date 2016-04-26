@@ -163,6 +163,8 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 
 + There should be a blank line before and after a if-else.
 
++ In the case of the limit of 80 characters is surpassed, and the tags need to be on different lines, there should be a blank line after it.
+
 ## 13. Style of SASS/CSS
 + There should have one space before the curly braces.  
 + The same style utilized in files .rb should be utilized in files .css and SASS.
