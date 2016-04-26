@@ -159,6 +159,10 @@ This itens are completely configurable in the most up-to-date IDE's. The pattern
 + In the case of the limit of 80 characters per line does not exceed the **_tags_** must be on the same line content.   
 ![Example of same line content](http://imageshack.com/a/img923/3938/kif7Ws.png)
 
++ There should be a blank line after a 'div' statement. And one before the end of it.
+
++ There should be a blank line before and after a if-else.
+
 ## 13. Style of SASS/CSS
 + There should have one space before the curly braces.  
 + The same style utilized in files .rb should be utilized in files .css and SASS.
