@@ -225,7 +225,7 @@ _/*# nothing to do*/_
 
 ## 19. Errors Handling
 + The errors handling will be dealt with the gem 'Preconditions', this gem provides a simple set of methods for checking arguments being passed into a method. 
-+ Use assertive's to test the code in development time.
++ Using the gem "solid_assert" to use assertive's in ruby, this is the best analogy in ruby to do this, to test the code in development time.
 
 ## 20. Explicit groupings
 + The project is using the MVC design pattern, so new files must be organized in it's relevant folder. 
