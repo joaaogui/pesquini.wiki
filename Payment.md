@@ -19,7 +19,7 @@
  * Stores the process number of the payment 
 
 * **Float initial_value**
- * Stores the initial value of the payment
+ * Stores the initial value of the payment in brazilian real (R$).
 
 * **Date sign_date**
  * Stores the sign date of the payment.
