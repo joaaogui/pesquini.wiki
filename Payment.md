@@ -5,7 +5,7 @@
 # Methods
 
  * **def refresh!** 
-  * Finds the payment related with its process, which is the CNPJ of the enterprise.
+  * Finds the payment related with its process, by the CNPJ of the enterprise.
 
 # Variables
 
