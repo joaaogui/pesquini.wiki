@@ -9,14 +9,14 @@
 
 # Variables
 
-* **p**
- * Stores the payment found.
+* **payments_process_number**
+ * Receives and store the payment found.
 
 * **String identifier**
- * Stores the id of the payment.
+ * Receives and store the id of the payment regarding the enterprise in question.
 
 * **String process_number**
- * Stores the process number of the payment 
+ * Receives and store the process number of the payment related. 
 
 * **Float initial_value**
  * Stores the initial value of the payment in brazilian real (R$).
@@ -32,4 +32,3 @@
 
 * **Integer Enterprise_id**
  * Stores the id of the enterprise that received the payment. 
-
